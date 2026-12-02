@@ -1,8 +1,6 @@
 import { NextResponse } from "next/server";
-import {
-  getEntitlementResult,
-  isEntitlementFeature,
-} from "@/features/entitlements/entitlements.server";
+import { getEntitlementResult } from "@/features/entitlements/entitlements.server";
+import { isEntitlementFeature } from "@/features/entitlements/entitlements";
 import { verifyFirebaseAccount } from "@/services/food-providers.server";
 
 export const runtime = "nodejs";
