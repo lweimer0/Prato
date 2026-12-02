@@ -1,0 +1,511 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.tracking-shell,
+.tracking-shell * {
+  box-sizing: border-box;
+}
+
+.tracking-shell {
+  min-height: 100vh;
+  color: #20342b;
+  background: #f5f7f3;
+}
+
+.tracking-header {
+  display: flex;
+  min-height: 76px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 14px max(24px, calc((100vw - 1060px) / 2));
+  border-bottom: 1px solid #e4e9e4;
+  background: #fff;
+}
+
+.tracking-brand {
+  color: #20342b;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -2px;
+  text-decoration: none;
+}
+
+.tracking-brand span {
+  color: #d78a56;
+}
+
+.tracking-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.tracking-header nav a {
+  color: #477a58;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.tracking-main {
+  width: min(100% - 40px, 920px);
+  margin: 0 auto;
+  padding: 48px 0 90px;
+}
+
+.tracking-eyebrow {
+  margin: 0 0 10px;
+  color: #477a58;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.tracking-main h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 5vw, 46px);
+  font-weight: 500;
+  letter-spacing: -1.6px;
+}
+
+.tracking-intro {
+  margin: 12px 0 26px;
+  color: #78857d;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.tracking-date-panel {
+  display: flex;
+  min-height: 76px;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 26px;
+  padding: 12px;
+  border: 1px solid #e4e9e4;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.tracking-date-step,
+.tracking-today-button,
+.tracking-error button {
+  min-height: 38px;
+  padding: 0 12px;
+  border: 1px solid #dfe6df;
+  border-radius: 7px;
+  color: #315d40;
+  background: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.tracking-date-step {
+  width: 40px;
+  padding: 0;
+  font-size: 18px;
+}
+
+.tracking-date-step:disabled,
+.tracking-today-button:disabled,
+.tracking-error button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.tracking-date-current {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  text-align: center;
+}
+
+.tracking-date-current strong {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.tracking-date-current input {
+  border: 0;
+  color: #78857d;
+  background: transparent;
+  font: inherit;
+  font-size: 11px;
+}
+
+.tracking-status,
+.tracking-empty,
+.tracking-error {
+  padding: 18px;
+  border-radius: 9px;
+  color: #54645a;
+  background: #fff;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.tracking-empty {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding: 34px 20px;
+  text-align: center;
+}
+
+.tracking-empty h2,
+.tracking-form-panel h2,
+.tracking-section h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.tracking-empty p,
+.tracking-error p {
+  margin: 0;
+}
+
+.tracking-empty a {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 15px;
+  border-radius: 7px;
+  color: #fff;
+  background: #477a58;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.tracking-empty a:hover,
+.tracking-primary-button:hover {
+  background: #315d40;
+}
+
+.tracking-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 16px;
+  color: #9b302a;
+  background: #fbecea;
+}
+
+.tracking-error button {
+  flex-shrink: 0;
+  color: #9b302a;
+}
+
+.tracking-sections {
+  display: grid;
+  gap: 28px;
+}
+
+.tracking-section {
+  display: grid;
+  gap: 14px;
+}
+
+.tracking-section-note {
+  margin: -5px 0 0;
+  color: #78857d;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.tracking-section-note button {
+  min-height: 38px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 7px;
+  color: #fff;
+  background: #477a58;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tracking-metric-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.tracking-metric-card {
+  display: grid;
+  gap: 8px;
+  min-height: 106px;
+  padding: 16px;
+  border: 1px solid #e4e9e4;
+  border-radius: 9px;
+  background: #fff;
+}
+
+.tracking-metric-card > span {
+  color: #78857d;
+  font-size: 12px;
+}
+
+.tracking-metric-card strong,
+.tracking-water-total strong {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.tracking-metric-card small,
+.tracking-water-total small {
+  margin-left: 5px;
+  color: #78857d;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.tracking-metric-card p {
+  margin: 0;
+  color: #78857d;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.tracking-form-panel,
+.tracking-water-total {
+  margin-bottom: 18px;
+  padding: 22px;
+  border: 1px solid #e4e9e4;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.tracking-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.tracking-form label {
+  display: grid;
+  flex: 1;
+  gap: 7px;
+  color: #54645a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.tracking-form input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid #dfe6df;
+  border-radius: 7px;
+  color: #20342b;
+  background: #fff;
+  font: inherit;
+  font-size: 15px;
+}
+
+.tracking-primary-button {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 7px;
+  color: #fff;
+  background: #477a58;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tracking-primary-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.tracking-form-note,
+.tracking-error-text,
+.tracking-success {
+  margin: 12px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.tracking-form-note {
+  color: #78857d;
+}
+
+.tracking-error-text {
+  color: #9b302a;
+}
+
+.tracking-success {
+  color: #315d40;
+}
+
+.tracking-water-total {
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.tracking-water-total p {
+  margin: 0;
+  color: #78857d;
+  font-size: 12px;
+}
+
+.tracking-water-total strong {
+  font-size: 32px;
+}
+
+.tracking-water-total span {
+  color: #78857d;
+  font-size: 12px;
+}
+
+.tracking-history {
+  margin-top: 28px;
+  padding: 22px;
+  border: 1px solid #e4e9e4;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.tracking-chart {
+  margin: 0;
+}
+
+.tracking-chart svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+
+.tracking-chart-grid {
+  stroke: #e7ece7;
+  stroke-width: 1;
+}
+
+.tracking-chart-line {
+  stroke: #477a58;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 3;
+}
+
+.tracking-chart-point {
+  fill: #fff;
+  stroke: #477a58;
+  stroke-width: 3;
+}
+
+.tracking-chart-label {
+  fill: #78857d;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+}
+
+.tracking-chart figcaption {
+  color: #78857d;
+  font-size: 11px;
+  text-align: center;
+}
+
+.tracking-history-list {
+  display: grid;
+  gap: 0;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tracking-history-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 46px;
+  border-top: 1px solid #edf0ed;
+  color: #54645a;
+  font-size: 12px;
+}
+
+.tracking-history-list strong {
+  color: #20342b;
+  font-size: 13px;
+}
+
+.tracking-refreshing {
+  color: #78857d;
+  font-size: 11px;
+  text-align: right;
+}
+
+.tracking-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .tracking-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+    padding: 12px 20px;
+  }
+
+  .tracking-header nav {
+    gap: 12px;
+  }
+
+  .tracking-main {
+    width: min(100% - 32px, 600px);
+    padding-top: 34px;
+  }
+
+  .tracking-metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .tracking-form {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .tracking-date-panel {
+    gap: 7px;
+  }
+
+  .tracking-date-current strong {
+    font-size: 13px;
+  }
+
+  .tracking-history {
+    padding: 16px;
+  }
+}
