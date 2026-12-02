@@ -310,4 +310,3 @@ export function isMaxAiCoachEntitled(
 ): boolean {
   return hasEntitlement(claims, "ai-coach");
 }
-

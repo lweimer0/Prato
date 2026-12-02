@@ -74,4 +74,3 @@ export const foodMealLabels: Record<FoodMeal, string> = {
   dinner: "Jantar",
   snack: "Lanche",
 };
-
