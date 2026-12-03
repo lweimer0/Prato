@@ -33,7 +33,7 @@ export async function GET(request: Request) {
     if (!account) {
       return response({ message: "Sua sessão expirou. Entre novamente." }, 401);
     }
-    return response(getEntitlementResult(account.customAttributes, feature));
+    return response(getEntitlementResult(account.customAttributes, feature), 200);
   } catch (error) {
     return response(
       {
