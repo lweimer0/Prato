@@ -121,7 +121,8 @@ export const authService = {
     input: AccountReauthentication,
   ) {
     if (input.provider === "password") {
-      if (!user.email) {
+      const email = user.email;
+      if (!email) {
         return Promise.reject(
           new Error("Esta conta não possui um e-mail para reautenticação."),
         );
@@ -129,7 +130,7 @@ export const authService = {
       return withAuthError(() =>
         reauthenticateWithCredential(
           user,
-          EmailAuthProvider.credential(user.email, input.password),
+          EmailAuthProvider.credential(email, input.password),
         ),
       );
     }

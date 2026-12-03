@@ -11,10 +11,8 @@ import type {
   FitbitDailyMetrics,
   FitbitScope,
 } from "@/types/workout";
-import {
-  hasEntitlement,
-  type EntitlementFeature,
-} from "@/features/entitlements/entitlements.server";
+import type { EntitlementFeature } from "@/features/entitlements/entitlements";
+import { hasEntitlement } from "@/features/entitlements/entitlements.server";
 import { verifyFirebaseAccount } from "@/services/food-providers.server";
 
 export const FITBIT_STATE_COOKIE = "prato_fitbit_oauth_state";

@@ -368,10 +368,10 @@ export async function searchFoodProviders(options: {
   );
 
   for (const result of results) {
-    if ("error" in result) {
+    if (result.error !== undefined) {
       warnings.push(result.error);
     } else {
-      items.push(...result.items);
+      items.push(...(result.items ?? []));
     }
   }
 
